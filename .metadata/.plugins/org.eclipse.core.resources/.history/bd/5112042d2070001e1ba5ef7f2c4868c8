@@ -1,0 +1,4 @@
+../Core/Src/counter.c:13:9:counterShow	8	static
+../Core/Src/counter.c:26:6:CounterZero	4	static
+../Core/Src/counter.c:30:6:CounterUpdate	4	static
+../Core/Src/counter.c:34:9:CounterGetValue	4	static

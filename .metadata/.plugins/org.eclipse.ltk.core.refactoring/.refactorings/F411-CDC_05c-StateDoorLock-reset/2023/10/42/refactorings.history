@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;F411-CDC_05c-StateDoorLock-reset/F411-CDC_05b-StateDoorLock.ioc&apos; to &apos;F411-CDC_05c-StateDoorLock-reset.ioc&apos;" description="Rename resource &apos;F411-CDC_05b-StateDoorLock.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="F411-CDC_05b-StateDoorLock.ioc" name="F411-CDC_05c-StateDoorLock-reset.ioc" stamp="1697926032162" updateReferences="true"/>
+</session>

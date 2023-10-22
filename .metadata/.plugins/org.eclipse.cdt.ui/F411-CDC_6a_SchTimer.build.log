@@ -1,0 +1,10 @@
+07:42:19 **** Incremental Build of configuration Debug for project F411-CDC_6a_SchTimer ****
+make -j16 all 
+arm-none-eabi-size   F411-CDC_6a_SchTimer.elf 
+   text	   data	    bss	    dec	    hex	filename
+  41952	    356	   9484	  51792	   ca50	F411-CDC_6a_SchTimer.elf
+Finished building: default.size.stdout
+ 
+
+07:42:20 Build Finished. 0 errors, 0 warnings. (took 290ms)
+

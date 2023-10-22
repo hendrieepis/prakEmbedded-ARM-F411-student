@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;F411-CDC_04b-Seos-ObjectDetected/F411-CDC_04c-Seos-ObjectDetected-reset-timeout.ioc&apos; to &apos;F411-CDC_04b-Seos-ObjectDetected.ioc&apos;" description="Rename resource &apos;F411-CDC_04c-Seos-ObjectDetected-reset-timeout.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="F411-CDC_04c-Seos-ObjectDetected-reset-timeout.ioc" name="F411-CDC_04b-Seos-ObjectDetected.ioc" stamp="1697899529227" updateReferences="true"/>
+</session>

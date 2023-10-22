@@ -1,0 +1,3 @@
+../Core/Src/counter.c:13:9:counterShow	1
+../Core/Src/counter.c:25:6:CounterZero	1
+../Core/Src/counter.c:29:6:CounterUpdate	1

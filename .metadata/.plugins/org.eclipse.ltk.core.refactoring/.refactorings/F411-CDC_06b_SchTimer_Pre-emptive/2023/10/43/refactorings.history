@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;F411-CDC_06b_SchTimer_Pre-emptive/F411-CDC_06a_SchTimer.ioc&apos; to &apos;F411-CDC_06b_SchTimer_Pre-emptive.ioc&apos;" description="Rename resource &apos;F411-CDC_06a_SchTimer.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="F411-CDC_06a_SchTimer.ioc" name="F411-CDC_06b_SchTimer_Pre-emptive.ioc" stamp="1697937129409" updateReferences="true"/>
+</session>
