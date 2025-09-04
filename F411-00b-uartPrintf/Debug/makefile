@@ -1,6 +1,6 @@
 ################################################################################
 # Automatically-generated file. Do not edit!
-# Toolchain: GNU Tools for STM32 (11.3.rel1)
+# Toolchain: GNU Tools for STM32 (13.3.rel1)
 ################################################################################
 
 -include ../makefile.init
@@ -52,6 +52,12 @@ default.size.stdout \
 OBJDUMP_LIST += \
 F411-00b-uartPrintf.list \
 
+OBJCOPY_HEX += \
+F411-00b-uartPrintf.hex \
+
+OBJCOPY_BIN += \
+F411-00b-uartPrintf.bin \
+
 
 # All Target
 all: main-build
@@ -60,8 +66,8 @@ all: main-build
 main-build: F411-00b-uartPrintf.elf secondary-outputs
 
 # Tool invocations
-F411-00b-uartPrintf.elf F411-00b-uartPrintf.map: $(OBJS) $(USER_OBJS) /home/hendri/MyWorkspace/workspaceAC6-F411/F411-00b-uartPrintf/STM32F411CEUX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "F411-00b-uartPrintf.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/home/hendri/MyWorkspace/workspaceAC6-F411/F411-00b-uartPrintf/STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="F411-00b-uartPrintf.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+F411-00b-uartPrintf.elf F411-00b-uartPrintf.map: $(OBJS) $(USER_OBJS) C:\Users\hendri\Documents\prakEmbedded-ARM-F411\F411-00b-uartPrintf\STM32F411CEUX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "F411-00b-uartPrintf.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\hendri\Documents\prakEmbedded-ARM-F411\F411-00b-uartPrintf\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="F411-00b-uartPrintf.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
@@ -75,12 +81,22 @@ F411-00b-uartPrintf.list: $(EXECUTABLES) makefile objects.list $(OPTIONAL_TOOL_D
 	@echo 'Finished building: $@'
 	@echo ' '
 
+F411-00b-uartPrintf.hex: $(EXECUTABLES) makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-objcopy  -O ihex $(EXECUTABLES) "F411-00b-uartPrintf.hex"
+	@echo 'Finished building: $@'
+	@echo ' '
+
+F411-00b-uartPrintf.bin: $(EXECUTABLES) makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-objcopy  -O binary $(EXECUTABLES) "F411-00b-uartPrintf.bin"
+	@echo 'Finished building: $@'
+	@echo ' '
+
 # Other Targets
 clean:
-	-$(RM) F411-00b-uartPrintf.elf F411-00b-uartPrintf.list F411-00b-uartPrintf.map default.size.stdout
+	-$(RM) F411-00b-uartPrintf.bin F411-00b-uartPrintf.elf F411-00b-uartPrintf.hex F411-00b-uartPrintf.list F411-00b-uartPrintf.map default.size.stdout
 	-@echo ' '
 
-secondary-outputs: $(SIZE_OUTPUT) $(OBJDUMP_LIST)
+secondary-outputs: $(SIZE_OUTPUT) $(OBJDUMP_LIST) $(OBJCOPY_HEX) $(OBJCOPY_BIN)
 
 fail-specified-linker-script-missing:
 	@echo 'Error: Cannot find the specified linker script. Check the linker settings in the build configuration.'

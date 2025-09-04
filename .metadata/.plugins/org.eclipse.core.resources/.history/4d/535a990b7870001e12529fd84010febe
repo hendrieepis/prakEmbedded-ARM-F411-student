@@ -1,8 +1,0 @@
-../Core/Src/hardwareinit.c:27:5:_write	1
-../Core/Src/hardwareinit.c:52:6:SystemClock_Config	3
-../Core/Src/hardwareinit.c:98:6:MX_ADC1_Init	3
-../Core/Src/hardwareinit.c:150:6:MX_I2C1_Init	2
-../Core/Src/hardwareinit.c:184:6:MX_SPI1_Init	2
-../Core/Src/hardwareinit.c:224:6:MX_USART2_UART_Init	2
-../Core/Src/hardwareinit.c:257:6:MX_GPIO_Init	1
-../Core/Src/hardwareinit.c:327:6:Error_Handler	1

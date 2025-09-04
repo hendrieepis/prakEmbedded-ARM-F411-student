@@ -119,6 +119,8 @@ int main(void)
 //	  CDC_Transmit_FS(buffer,sizeof(buffer));
 	  printf("halo dunia printf \n\r");
 	  HAL_Delay(1000);
+	  HAL_GPIO_TogglePin(LED1_GPIO_Port, LED1_Pin);
+	  HAL_Delay(800);
   }
   /* USER CODE END 3 */
 }

@@ -1,4 +1,0 @@
-../Core/Src/seos.c:15:6:HAL_TIM_PeriodElapsedCallback	2
-../Core/Src/seos.c:22:6:SCH_INIT	1
-../Core/Src/seos.c:29:6:SCH_start	1
-../Core/Src/seos.c:34:6:MX_TIM2_Init	4
