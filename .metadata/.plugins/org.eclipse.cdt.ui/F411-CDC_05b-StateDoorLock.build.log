@@ -1,4 +1,4 @@
-12:44:12 **** Clean-only build of configuration Debug for project F411-CDC_05b-StateDoorLock ****
+12:57:10 **** Clean-only build of configuration Debug for project F411-CDC_05b-StateDoorLock ****
 make -j24 clean 
 rm -rf ./USB_DEVICE/Target/usbd_conf.cyclo ./USB_DEVICE/Target/usbd_conf.d ./USB_DEVICE/Target/usbd_conf.o ./USB_DEVICE/Target/usbd_conf.su
 rm -rf ./USB_DEVICE/App/usb_device.cyclo ./USB_DEVICE/App/usb_device.d ./USB_DEVICE/App/usb_device.o ./USB_DEVICE/App/usb_device.su ./USB_DEVICE/App/usbd_cdc_if.cyclo ./USB_DEVICE/App/usbd_cdc_if.d ./USB_DEVICE/App/usbd_cdc_if.o ./USB_DEVICE/App/usbd_cdc_if.su ./USB_DEVICE/App/usbd_desc.cyclo ./USB_DEVICE/App/usbd_desc.d ./USB_DEVICE/App/usbd_desc.o ./USB_DEVICE/App/usbd_desc.su
@@ -10,5 +10,5 @@ rm -rf ./Core/Src/checkboard.cyclo ./Core/Src/checkboard.d ./Core/Src/checkboard
 rm -rf F411-CDC_05b-StateDoorLock.elf F411-CDC_05b-StateDoorLock.list F411-CDC_05b-StateDoorLock.map default.size.stdout
  
 
-12:44:12 Build Finished. 0 errors, 0 warnings. (took 256ms)
+12:57:10 Build Finished. 0 errors, 0 warnings. (took 195ms)
 
